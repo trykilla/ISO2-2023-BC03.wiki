@@ -15,4 +15,4 @@ En esta primera reunión también nos hemos dividido en subgrupos de 2 personas,
 * Pedro Campos y Dario Andrés Fallavollita
 * Raúl Calzado y Adrián Carrasco. 
 
-#Reunión 2 -> 26-10-2022
+# Reunión 2 -> 26-10-2022
