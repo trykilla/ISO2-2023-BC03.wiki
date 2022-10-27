@@ -16,3 +16,5 @@ En esta primera reunión también nos hemos dividido en subgrupos de 2 personas,
 * Raúl Calzado y Adrián Carrasco. 
 
 # Reunión 2 -> 26-10-2022
+* Elección parcial de los casos de uso
+* Tareas a realizar para esta semana
