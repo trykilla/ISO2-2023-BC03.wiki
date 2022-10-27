@@ -33,4 +33,5 @@ La tarea de esta semana consiste en realizar la Iteración 0:
 - La pareja de Pedro y Dario realizarán el diagrama de requisitos
 - La pareja de Raúl y Adrián realizarán el diagrama de casos de uso
 - La pareja de Héctor y Rubén realizarán la planificación del proyecto
+
 Para ello se han creado los respectivos issues
