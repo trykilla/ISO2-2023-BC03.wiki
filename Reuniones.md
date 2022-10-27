@@ -23,7 +23,7 @@ En esta primera reunión también nos hemos dividido en subgrupos de 2 personas,
 Durante una llamada vía Discord todos los miembros del equipo hemos decidido que los casos de uso a desarrollar sean los siguientes:
 - Servicios de geoposicionamiento (usar la ubicación para ofrecer el servicio más cercano)
 - Los peregrinos podrán valorar los negocios y hacer recomendaciones
-- Los dueños de los neocios podrán añadir, editar, borrar, mostrar información sobre sus negocios, incluyendo los detalles más importantes
+- Los dueños de los negocios podrán añadir, editar, borrar, mostrar información sobre sus negocios, incluyendo los detalles más importantes
 - Los peregrinos podrán planificar las etapas en función de la disponibilidad de los recursos y tiempos disponibles
 - Mostrar información de los distintos caminos
 - Se mostrará el número de peregrinos que están satisfechos (al menos 4 estrellas sobre 5 en sus comentarios) con los diferentes servicios
