@@ -17,7 +17,7 @@ En esta primera reunión también nos hemos dividido en subgrupos de 2 personas,
 
 # Reunión 2 -> 26-10-2022
 * Elección de los casos de uso
-* Tareas a realizar para esta semana
+* Planificación y tareas de la semana
 
 ## 1. Elección de los casos de uso
 Durante una llamada vía Discord todos los miembros del equipo hemos decidido que los casos de uso a desarrollar sean los siguientes:
@@ -28,7 +28,7 @@ Durante una llamada vía Discord todos los miembros del equipo hemos decidido qu
 - Mostrar información de los distintos caminos
 - Se mostrará el número de peregrinos que están satisfechos (al menos 4 estrellas sobre 5 en sus comentarios) con los diferentes servicios
 
-## 2. Tareas a realizar para esta semana
+## 2. Planificación y tareas de la semana
 La tarea de esta semana consiste en realizar la Iteración 0:
 - La pareja de Pedro y Dario realizarán el diagrama de requisitos
 - La pareja de Raúl y Adrián realizarán el diagrama de casos de uso
