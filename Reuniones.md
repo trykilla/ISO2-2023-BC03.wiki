@@ -16,5 +16,18 @@ En esta primera reunión también nos hemos dividido en subgrupos de 2 personas,
 * Raúl Calzado y Adrián Carrasco. 
 
 # Reunión 2 -> 26-10-2022
-* Elección parcial de los casos de uso
+* Elección de los casos de uso
 * Tareas a realizar para esta semana
+
+## 1. Elección de los casos de uso
+Durante una llamada vía Discord todos los miembros del equipo hemos decidido que los casos de uso a desarrollar sean los siguientes:
+- Servicios de geoposicionamiento (usar la ubicación para ofrecer el servicio más cercano)
+- Valorar los negocios y hacer recomendaciones
+- Añadir, editar, borrar, mostrar información sobre sus negocios, incluyendo los detalles más
+    importantes.
+- Planificar las etapas en función de la disponibilidad de los recursos y tiempos disponibles para el
+    peregrino
+- Mostrar información de los distintos caminos
+- Número de peregrinos que han están satisfechos (al menos 4 estrellas sobre 5 en sus comentarios)
+    con los diferentes servicios
+
