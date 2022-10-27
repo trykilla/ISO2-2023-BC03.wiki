@@ -14,3 +14,5 @@ En esta primera reunión también nos hemos dividido en subgrupos de 2 personas,
 * Rubén Crespo y Héctor Alberca 
 * Pedro Campos y Dario Andrés Fallavollita
 * Raúl Calzado y Adrián Carrasco. 
+
+#Reunión 2 -> 26-10-2022
