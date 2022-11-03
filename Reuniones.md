@@ -16,11 +16,11 @@ En esta primera reunión también nos hemos dividido en subgrupos de 2 personas,
 * Raúl Calzado y Adrián Carrasco. 
 
 # Reunión 2 -> 26-10-2022
-* Elección de los casos de uso
+* Elección de los requisitos funcionales
 * Planificación y tareas de la semana
 
-## 1. Elección de los casos de uso
-Durante una llamada vía Discord todos los miembros del equipo hemos decidido que los casos de uso a desarrollar sean los siguientes:
+## 1. Elección de los requisitos funcionales
+Durante una llamada vía Discord todos los miembros del equipo hemos decidido que requisitos funcionales a desarrollar sean los siguientes:
 - Servicios de geoposicionamiento (usar la ubicación para ofrecer el servicio más cercano)
 - Los peregrinos podrán valorar los negocios y hacer recomendaciones
 - Los dueños de los negocios podrán añadir, editar, borrar, mostrar información sobre sus negocios, incluyendo los detalles más importantes
