@@ -42,7 +42,7 @@ Para ello se han creado los respectivos issues
 Temas a tratar: 
 * Planificación y tareas de la semana
 
-Al comienzo de esta reunión se preguntó si hubo algún problema con las tareas asignadas y de forma unánime se ha llegado a la conclusión que hay rehacer la planificación temporal del proyecto, por lo cual su entrega se retrasará a la semana que viene.
+Al comienzo de esta reunión se preguntó si hubo algún problema con las tareas asignadas y de forma unánime se ha llegado a la conclusión que hay que rehacer la planificación temporal del proyecto, por lo cual su entrega se retrasará a la semana que viene.
 ### 1. Planificación y tareas de la semana
 - Como se ha dicho antes, rehacer la planificación temporal del proyecto 
 - Empezar a trabajar con Maven
