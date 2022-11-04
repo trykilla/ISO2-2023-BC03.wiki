@@ -35,3 +35,10 @@ La tarea de esta semana consiste en realizar la Iteración 0:
 - La pareja de Héctor y Rubén realizarán la planificación del proyecto
 
 Para ello se han creado los respectivos issues
+
+# Reunion 3 -> 3-11-2022
+* Planificación y tareas de la semana
+Al comienzo de esta reunión se preguntó si hubo algún problema con las tareas asignadas y de forma unánime se ha llegado a la conclusión que hay rehacer la planificación temporal del proyecto, por lo cual su entrega se retrasará a la semana que viene.
+## 1. Planificación y tareas de la semana
+- Como se ha dicho antes, rehacer la planificación temporal del proyecto 
+- Empezar a trabajar con Maven
