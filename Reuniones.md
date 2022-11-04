@@ -1,4 +1,5 @@
 # Reunión 1 -> 17-10-2022
+Temas a tratar: 
 * Elección del representante y del secretario
 * Horario de las reuniones
 * Planificación y tareas de la semana
@@ -16,6 +17,7 @@ En esta primera reunión también nos hemos dividido en subgrupos de 2 personas,
 * Raúl Calzado y Adrián Carrasco. 
 
 # Reunión 2 -> 26-10-2022
+Temas a tratar: 
 * Elección de los requisitos funcionales
 * Planificación y tareas de la semana
 
@@ -37,6 +39,7 @@ La tarea de esta semana consiste en realizar la Iteración 0:
 Para ello se han creado los respectivos issues
 
 # Reunion 3 -> 3-11-2022
+Temas a tratar: 
 * Planificación y tareas de la semana
 
 Al comienzo de esta reunión se preguntó si hubo algún problema con las tareas asignadas y de forma unánime se ha llegado a la conclusión que hay rehacer la planificación temporal del proyecto, por lo cual su entrega se retrasará a la semana que viene.
