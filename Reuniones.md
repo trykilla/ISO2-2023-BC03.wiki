@@ -2,7 +2,7 @@
 * Elección del representante y del secretario
 * Horario de las reuniones
 * Planificación y tareas de la semana
-## 1. Elección del representante y secretario
+### 1. Elección del representante y secretario
 Por votación unánime se ha decido elegir como representante a Héctor Alberca Sánchez-Quintanar y como secretario a Pedro Campos Castellanos.
 Los elegidos están de acuerdo con la decisión y se hacen cargo de las tareas correspondientes
 ## 2. Horario de las reuniones
