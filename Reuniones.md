@@ -5,9 +5,9 @@
 ### 1. Elección del representante y secretario
 Por votación unánime se ha decido elegir como representante a Héctor Alberca Sánchez-Quintanar y como secretario a Pedro Campos Castellanos.
 Los elegidos están de acuerdo con la decisión y se hacen cargo de las tareas correspondientes
-## 2. Horario de las reuniones
+### 2. Horario de las reuniones
 Las reuniones se harán intercalando entre Lunes y Miércoles, dependiendo de la disponibilidad de los miembros del grupo. Los Lunes a las 15.30 y los Miércoles a las 11.30
-## 3. Planificación y tareas de la semana
+### 3. Planificación y tareas de la semana
 Para la semana uno, se prepararán los requisitos que habrá que desarrollar en nuestro software y la creación del repositorio donde se trabajará a lo largo de todas las sesiones hasta llegar a un proyecto final
 
 En esta primera reunión también nos hemos dividido en subgrupos de 2 personas, que trabajarán de forma conjunta a lo largo del proyecto. Las parejas quedan definidas de la siguiente manera:
@@ -19,7 +19,7 @@ En esta primera reunión también nos hemos dividido en subgrupos de 2 personas,
 * Elección de los requisitos funcionales
 * Planificación y tareas de la semana
 
-## 1. Elección de los requisitos funcionales
+### 1. Elección de los requisitos funcionales
 Durante una llamada vía Discord todos los miembros del equipo hemos decidido que requisitos funcionales a desarrollar sean los siguientes:
 - Servicios de geoposicionamiento (usar la ubicación para ofrecer el servicio más cercano)
 - Los peregrinos podrán valorar los negocios y hacer recomendaciones
@@ -28,7 +28,7 @@ Durante una llamada vía Discord todos los miembros del equipo hemos decidido qu
 - Mostrar información de los distintos caminos
 - Se mostrará el número de peregrinos que están satisfechos (al menos 4 estrellas sobre 5 en sus comentarios) con los diferentes servicios
 
-## 2. Planificación y tareas de la semana
+### 2. Planificación y tareas de la semana
 La tarea de esta semana consiste en realizar la Iteración 0:
 - La pareja de Pedro y Dario realizarán el diagrama de requisitos
 - La pareja de Raúl y Adrián realizarán el diagrama de casos de uso
@@ -40,6 +40,6 @@ Para ello se han creado los respectivos issues
 * Planificación y tareas de la semana
 
 Al comienzo de esta reunión se preguntó si hubo algún problema con las tareas asignadas y de forma unánime se ha llegado a la conclusión que hay rehacer la planificación temporal del proyecto, por lo cual su entrega se retrasará a la semana que viene.
-## 1. Planificación y tareas de la semana
+### 1. Planificación y tareas de la semana
 - Como se ha dicho antes, rehacer la planificación temporal del proyecto 
 - Empezar a trabajar con Maven
