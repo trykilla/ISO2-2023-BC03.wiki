@@ -9,7 +9,7 @@ En la [Reunión 1](https://github.com/trykilla/ISO2-2023-BC03/wiki/Reuniones#reu
 
 # Requisitos funcionales
 
-Estos son los requisitos funcionales que se decidieron en la Reunión 2, aquí los presentamos en función de los actores que intervienen en cada requisito:
+Estos son los requisitos funcionales que se decidieron en la [Reunión 2](https://github.com/trykilla/ISO2-2023-BC03/wiki/Reuniones#reuni%C3%B3n-2---26-10-2022), aquí los presentamos en función de los actores que intervienen en cada requisito:
 
 Todos los usuarios:
 * RF1. Login
