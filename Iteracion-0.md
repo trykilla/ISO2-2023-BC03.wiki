@@ -9,15 +9,45 @@ Y como se decidió en la Reunión 1 Hector Alberca será el representante y Pedr
 
 # Requisitos funcionales
 
-Como se decidió en la Reunión 2 los requisitos funcionales que hemos seleccionado son:
+Estos son los requisitos funcionales que se decidieron en la Reunión 2, aquí los presentamos en función de los actores que intervienen en cada requisito:
 
-- Login
-- Servicios de geoposicionamiento (usar la ubicación para ofrecer el servicio más cercano)
-- Los peregrinos podrán valorar los negocios y hacer recomendaciones
-- Los dueños de los negocios podrán añadir, editar, borrar, mostrar información sobre sus negocios, incluyendo los detalles más importantes
-- Los peregrinos podrán planificar las etapas en función de la disponibilidad de los recursos y tiempos disponibles
-- Mostrar información de los distintos caminos
-- Se mostrará el número de peregrinos que están satisfechos (al menos 4 estrellas sobre 5 en sus comentarios) con los diferentes servicios
+Todos los usuarios:
+* RF1. Login
+
+Servidor:
+* RF2. Ofrecer servicios de geoposicionamiento
+
+Dueño de un negocio: 
+* RF4. Añadir, editar, borrar, mostrar información sobre sus negocios, incluyendo los detalles más importantes
+
+Usuario administrador:
+* RF7. Mostrar el número de peregrinos que están satisfechos (al menos 4 estrellas sobre 5 en sus comentarios) con los diferentes servicios
+
+Usuario cliente:
+* RF3. Valorar los negocios y hacer recomendaciones
+* RF5. Planificar las etapas en función de la disponibilidad de los recursos y tiempos disponibles
+* RF6. Mostrar información de los distintos caminos
+
+En una conversación vía Whatsapp se decidió la prioridad de cada requisito funcional quedando de la siguiente manera:
+
+Prioridad 1:
+* RF1. Login
+
+Prioridad 2:
+* RF2. Ofrecer servicios de geoposicionamiento
+* RF3. Valorar los negocios y hacer recomendaciones
+
+Prioridad 3:
+* RF4. Añadir, editar, borrar, mostrar información sobre sus negocios, incluyendo los detalles más importantes
+
+Prioridad 4:
+* RF5. Planificar las etapas en función de la disponibilidad de los recursos y tiempos disponibles
+* RF6. Mostrar información de los distintos caminos 
+
+Prioridad 5:
+* RF7. Mostrar el número de peregrinos que están satisfechos (al menos 4 estrellas sobre 5 en sus comentarios) con los diferentes servicios
+
+# Diagrama de casos de uso y requisitos
 
 # Planificación temporal y estimación del proyecto
 
