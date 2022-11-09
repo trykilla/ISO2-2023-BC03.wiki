@@ -49,7 +49,6 @@ Prioridad 5:
 
 # Diagrama de casos de uso y requisitos
 
-![Diagrama de requisitos](C:\Users\pedri\OneDrive\Escritorio)
 
 # Planificación temporal y estimación del proyecto
 
