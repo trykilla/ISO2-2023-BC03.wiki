@@ -1,6 +1,6 @@
 # Equipo
 
-Vamos a establecer a 6 trabajadores, los cuales pueden desempeñar las mismas tareas y todos cobrarán por igual. Además como se dijo en la Reunión 1 se va a subdividir el equipo en 3 grupos de 2 personas: 
+Vamos a establecer a 6 trabajadores, los cuales pueden desempeñar las mismas tareas y todos cobrarán por igual. Además como se dijo en la [Reunión 1](https://github.com/trykilla/ISO2-2023-BC03/wiki/Reuniones#reuni%C3%B3n-1---17-10-2022) se va a subdividir el equipo en 3 grupos de 2 personas: 
 * Rubén Crespo y Héctor Alberca 
 * Pedro Campos y Dario Andrés Fallavollita
 * Raúl Calzado y Adrián Carrasco. 
