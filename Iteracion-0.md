@@ -49,6 +49,8 @@ Prioridad 5:
 
 # Diagrama de casos de uso y requisitos
 
+![Diagrama de requisitos](C:\Users\pedri\OneDrive\Escritorio)
+
 # Planificación temporal y estimación del proyecto
 
 Dueño de un negocio
@@ -97,7 +99,6 @@ Suma total
 | RF:5 | CDU:5 |      Planificar etapas     |     4     |    6   |   5  |  10  |  18 |    11   |
 | RF:6 | CDU:6 | Informacion de los caminos |     4     |    5   |   8  |  12 |  15 |    6    |
 | RF:7 | CDU:7 |    Peregrinos Satisfechos  |     5     |    2   |   13  |  23 |  20 |    3    |
-
 
 
 LLevando a cabo una planificación unificada de desarrollo, con una estimación de los tiempos
