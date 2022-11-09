@@ -5,7 +5,7 @@ Vamos a establecer a 6 trabajadores, los cuales pueden desempeñar las mismas ta
 * Pedro Campos y Dario Andrés Fallavollita
 * Raúl Calzado y Adrián Carrasco. 
 
-Y como se decidió en la Reunión 1 Hector Alberca será el representante y Pedro Campos el secretario, éste último será el encargado de modificar la wiki.
+En la [Reunión 1](https://github.com/trykilla/ISO2-2023-BC03/wiki/Reuniones#reuni%C3%B3n-1---17-10-2022) también se acordó que Hector Alberca será el representante y Pedro Campos el secretario, éste último será el encargado de modificar la wiki.
 
 # Requisitos funcionales
 
