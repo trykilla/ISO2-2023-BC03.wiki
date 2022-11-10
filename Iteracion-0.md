@@ -49,6 +49,24 @@ Prioridad 5:
 
 # Diagrama de casos de uso y requisitos
 
+## Requisitos
+![image](https://user-images.githubusercontent.com/109770731/201060575-a4401a80-39dd-432b-9762-7687a032adda.png)
+
+## Casos de Uso
+
+![image](https://user-images.githubusercontent.com/109770731/201063107-4d875116-fb93-41ee-8c46-a637b60a4f67.png)
+
+![image](https://user-images.githubusercontent.com/109770731/201063143-9c2da23e-432a-442a-b716-f617a9bdf784.png)
+
+![image](https://user-images.githubusercontent.com/109770731/201063221-9c48a6af-2faa-4447-bda4-52c94ea825ed.png)
+
+![image](https://user-images.githubusercontent.com/109770731/201063284-16d37e87-7d92-4749-91f7-26084c397caa.png)
+
+![image](https://user-images.githubusercontent.com/109770731/201063350-9ad952a1-01ee-4bc7-9cc1-6e32daa5e403.png)
+
+![image](https://user-images.githubusercontent.com/109770731/201063408-bfce5931-09cd-49c9-8945-3b98f8e88462.png)
+
+![image](https://user-images.githubusercontent.com/109770731/201063460-2375a79a-5058-49bd-ad3b-4af5024036a5.png)
 
 # Planificación temporal y estimación del proyecto
 
