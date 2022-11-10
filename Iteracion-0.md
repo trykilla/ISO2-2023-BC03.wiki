@@ -118,7 +118,7 @@ Suma total
 | RF:7 | CDU:7 |    Peregrinos Satisfechos  |     5     |    2   |   13  |  23 |  20 |    3    |
 
 
-LLevando a cabo una planificación unificada de desarrollo, con una estimación de los tiempos
+Llevando a cabo una planificación unificada de desarrollo, con una estimación de los tiempos
 necesarios para cada requisito funcional. Teniendo en cuenta que son 3 equipos de trabajadores 
 (2 personas en cada equipo) y cada uno de estos equipos trabaja 8 horas diarias. Cobrando cada equipo 20 euros la hora.
 En nuestro equipo de trabajo también se trabaja en festivos.
