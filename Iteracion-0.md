@@ -75,7 +75,7 @@ Dueño de un negocio
 | Req  | CDU   | Definición       | Prioridad | Requis | Anal | Dis | Imp | Pruebas |
 |:------:|:-------:|:------------------:|:-----------:|:--------:|:------:|:-----:|:-----:|:---------:|
 | RF:1 | CDU:1 |       Login      |     1     |    1   |   1  |  1  |  3 |    5    |
-| RF:4 | CDU:4 | Info de Negocios |     3     |    3   |   2  |  5  |  12 |    6   |
+| RF:4 | CDU:4 | Info de Negocios |     3     |    3   |   2  |  5  |  8 |    6   |
 
 
 Usuario -> Administrador
@@ -112,17 +112,19 @@ Suma total
 | RF:1 | CDU:1 |            Login           |     1     |    6   |   6  |  13  |  23  |    18    |
 | RF:2 | CDU:2 |       Geoposicionamiento   |     2     |    6   |   11  |  12 |  24 |    17    |
 | RF:3 | CDU:3 |        Valoraciones        |     2     |    3   |   10  |  15  |  22 |    6    |
-| RF:4 | CDU:4 | Info de Negocios           |     3     |    6   |   7  |  14  |  22 |    18   |
+| RF:4 | CDU:4 | Info de Negocios           |     3     |    6   |   7  |  14  |  18 |    18   |
 | RF:5 | CDU:5 |      Planificar etapas     |     4     |    6   |   5  |  10  |  18 |    11   |
 | RF:6 | CDU:6 | Informacion de los caminos |     4     |    5   |   8  |  12 |  15 |    6    |
 | RF:7 | CDU:7 |    Peregrinos Satisfechos  |     5     |    2   |   13  |  23 |  20 |    3    |
 
 
-Llevando a cabo una planificación unificada de desarrollo, con una estimación de los tiempos
+* Llevando a cabo una planificación unificada de desarrollo, con una estimación de los tiempos
 necesarios para cada requisito funcional. Teniendo en cuenta que son 3 equipos de trabajadores 
 (2 personas en cada equipo) y cada uno de estos equipos trabaja 8 horas diarias. Cobrando cada equipo 20 euros la hora.
 En nuestro equipo de trabajo también se trabaja en festivos.
-Todas las personas pueden trabajar en todos los ámbitos y las tareas se pueden repartir pero no solapar iteraciones.
+Todas las personas pueden trabajar en todos los ámbitos, solapando iteraciones.
 Empezando el día 14 de noviembre y con una iteración final de una duración de 3 días. 
-Finalmente, nuestro software quedará definido el día 14 de diciembre, con un esfuerzo total de 416 horas.
-Por lo tanto, si tenemos 416 horas a repartir entre los 3 equipos. El precio será un total de 416*20, 8320€
+Finalmente, nuestro software quedará definido el día 14 de diciembre, con un esfuerzo total de 412 horas.
+Por lo tanto, si tenemos 412 horas a repartir entre los 3 equipos. El precio será un total de 412*20, 8240€
+  
+
