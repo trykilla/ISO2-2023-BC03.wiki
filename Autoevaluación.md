@@ -1,0 +1,1 @@
+Aquí pondremos cómo nos valoramos como equipo.
