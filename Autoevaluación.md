@@ -1,0 +1,1 @@
+Aquí pondremos cómo nos evaluamos cada integrante del equipo.
