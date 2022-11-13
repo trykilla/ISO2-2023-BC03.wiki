@@ -117,6 +117,19 @@ Suma total
 | RF:6 | CDU:6 | Informacion de los caminos |     4     |    5   |   8  |  12 |  15 |    6    |
 | RF:7 | CDU:7 |    Peregrinos Satisfechos  |     5     |    2   |   13  |  23 |  20 |    3    |
 
+* Planificación ->
+
+![image](https://user-images.githubusercontent.com/109770731/201519911-900261b9-6fb7-4185-8853-7aad0f4e93cc.png)
+![image](https://user-images.githubusercontent.com/109770731/201519925-34e4890e-640e-442c-b95b-e2852756d965.png)
+![image](https://user-images.githubusercontent.com/109770731/201519936-31a11f79-eba4-49a8-ab5c-6cd4a77d7536.png)
+![image](https://user-images.githubusercontent.com/109770731/201519950-3182bf90-af04-43ce-8155-dd749e66227a.png)
+![image](https://user-images.githubusercontent.com/109770731/201519977-0509d97b-2fcb-4e97-9f29-c65ed888cfae.png)
+
+![image](https://user-images.githubusercontent.com/109770731/201519993-94eca26e-88cf-426e-84ff-69e2ac7cc661.png)
+
+* Calendario ->
+![image](https://user-images.githubusercontent.com/109770731/201519999-b3babd74-30e5-4161-bceb-4cd7bb6101a9.png)
+![image](https://user-images.githubusercontent.com/109770731/201520010-1c7969e0-4682-4147-8e1d-96adfa1ca49d.png)
 
 * Llevando a cabo una planificación unificada de desarrollo, con una estimación de los tiempos
 necesarios para cada requisito funcional. Teniendo en cuenta que son 3 equipos de trabajadores 
