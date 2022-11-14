@@ -50,7 +50,7 @@ Prioridad 5:
 # Diagrama de casos de uso y requisitos
 
 ## Requisitos
-![image](https://user-images.githubusercontent.com/109770731/201060575-a4401a80-39dd-432b-9762-7687a032adda.png)
+![image](https://user-images.githubusercontent.com/109770731/201769975-d2904091-4b9b-46ab-9e0a-0b5d3bea63eb.png)
 
 ## Casos de Uso
 
