@@ -53,7 +53,7 @@ Temas a tratar:
 * Planificación y tareas de la semana
 
 ### 1. Repaso de tareas de la semana
-Tras discutirlo todos los miembros del grupo dimos por terminada la planificación temporal de nuestro proyecto y aprobamos el calendario propuesto el cual quedó reflejado en la sección de [Planificación temporal y estimación de nuestro proyecto](https://github.com/trykilla/ISO2-2023-BC03/wiki/Iteracion-0#planificaci%C3%B3n-temporal-y-estimaci%C3%B3n-del-proyecto).
+Tras discutirlo todos los miembros del grupo dimos por terminada la planificación temporal de nuestro proyecto, donde decidimos que íbamos a solapar iteraciones, y aprobamos el calendario propuesto el cual quedó reflejado en la sección de [Planificación temporal y estimación de nuestro proyecto](https://github.com/trykilla/ISO2-2023-BC03/wiki/Iteracion-0#planificaci%C3%B3n-temporal-y-estimaci%C3%B3n-del-proyecto).
 
 ### 2. Planificación y tareas de la semana
 Como queda reflejado en el calendario, la semana que viene empezamos con la Iteración 1 y el reparto de tareas queda reflejado en [Planificación temporal y estimación de nuestro proyecto](https://github.com/trykilla/ISO2-2023-BC03/wiki/Iteracion-0#planificaci%C3%B3n-temporal-y-estimaci%C3%B3n-del-proyecto).
