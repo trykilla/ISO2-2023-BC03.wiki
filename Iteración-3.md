@@ -8,3 +8,4 @@ La descripción de este requisitos es la siguiente "Los peregrinos podrán valor
 
 * Buscar el negocio o lugar que les ha llamado la atención
 * Hacer comentarios del sitio que han buscado
+* Recomendar el sitio en su perfil
