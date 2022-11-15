@@ -15,7 +15,13 @@ Todos los usuarios:
 * RF1. Login
 
 Servidor:
+* RF1. Login
 * RF2. Ofrecer servicios de geoposicionamiento
+* RF3. Valorar los negocios y hacer recomendaciones
+* RF4. Añadir, editar, borrar, mostrar información sobre sus negocios, incluyendo los detalles más importantes
+* RF5. Planificar las etapas en función de la disponibilidad de los recursos y tiempos disponibles
+* RF6. Mostrar información de los distintos caminos
+* RF7. Mostrar el número de peregrinos que están satisfechos (al menos 4 estrellas sobre 5 en sus comentarios) con los diferentes servicios
 
 Dueño de un negocio: 
 * RF4. Añadir, editar, borrar, mostrar información sobre sus negocios, incluyendo los detalles más importantes
@@ -24,6 +30,7 @@ Usuario administrador:
 * RF7. Mostrar el número de peregrinos que están satisfechos (al menos 4 estrellas sobre 5 en sus comentarios) con los diferentes servicios
 
 Usuario cliente:
+* RF2. Ofrecer servicios de geoposicionamiento
 * RF3. Valorar los negocios y hacer recomendaciones
 * RF5. Planificar las etapas en función de la disponibilidad de los recursos y tiempos disponibles
 * RF6. Mostrar información de los distintos caminos
