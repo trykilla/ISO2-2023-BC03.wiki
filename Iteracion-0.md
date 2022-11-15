@@ -15,7 +15,6 @@ Todos los usuarios:
 * RF1. Login
 
 Servidor:
-* RF1. Login
 * RF2. Ofrecer servicios de geoposicionamiento
 * RF3. Valorar los negocios y hacer recomendaciones
 * RF4. Añadir, editar, borrar, mostrar información sobre sus negocios, incluyendo los detalles más importantes
