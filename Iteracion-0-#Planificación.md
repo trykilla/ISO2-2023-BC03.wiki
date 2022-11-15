@@ -60,19 +60,14 @@ Prioridad 5:
 
 ## Casos de Uso
 
-![image](https://user-images.githubusercontent.com/109770731/201063107-4d875116-fb93-41ee-8c46-a637b60a4f67.png)
+![image](https://user-images.githubusercontent.com/109770731/201920317-5f78440f-8d1e-42cc-860e-d7868be737ae.png)
+![image](https://user-images.githubusercontent.com/109770731/201920344-cb2ace5c-5a1a-4ad5-bb6e-ae3d151a4798.png)
+![image](https://user-images.githubusercontent.com/109770731/201920370-fc78e735-b46b-4f54-b71f-6d36653626e4.png)
+![image](https://user-images.githubusercontent.com/109770731/201920390-9b98204a-aed8-461d-ac3a-ec64775c2d7a.png)
+![image](https://user-images.githubusercontent.com/109770731/201920426-5f0fe461-91ed-41ac-b705-c97fefdc0239.png)
+![image](https://user-images.githubusercontent.com/109770731/201920470-98eb2145-8f7f-4467-9812-87c842455010.png)
+![image](https://user-images.githubusercontent.com/109770731/201920502-e5fdb5ea-dd79-453d-aa90-621150509632.png)
 
-![image](https://user-images.githubusercontent.com/109770731/201063143-9c2da23e-432a-442a-b716-f617a9bdf784.png)
-
-![image](https://user-images.githubusercontent.com/109770731/201063221-9c48a6af-2faa-4447-bda4-52c94ea825ed.png)
-
-![image](https://user-images.githubusercontent.com/109770731/201063284-16d37e87-7d92-4749-91f7-26084c397caa.png)
-
-![image](https://user-images.githubusercontent.com/109770731/201063350-9ad952a1-01ee-4bc7-9cc1-6e32daa5e403.png)
-
-![image](https://user-images.githubusercontent.com/109770731/201063408-bfce5931-09cd-49c9-8945-3b98f8e88462.png)
-
-![image](https://user-images.githubusercontent.com/109770731/201063460-2375a79a-5058-49bd-ad3b-4af5024036a5.png)
 
 # Planificación temporal y estimación del proyecto
 
