@@ -8,3 +8,7 @@ La descripción de este requisito es que para que un usuario pueda hacer uso de 
 
 * Registrarse en caso de que no lo estén
 * Validar sus credenciales
+
+## 2. ANALISIS.
+
+Hecho por Rubén Crespo y Héctor Alberca (15 de noviembre) 
