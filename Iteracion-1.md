@@ -12,3 +12,8 @@ La descripción de este requisito es que para que un usuario pueda hacer uso de 
 ## 2. ANALISIS.
 
 Hecho por Rubén Crespo y Héctor Alberca (15 de noviembre) 
+
+Para el diagrama de análisis implementamos tres tipos de clases con sus estereotipos:
+* Boundary: La UI del cliente y la del Servidor. 
+* Control: Ambos controles del cliente y servidor, con las funciones de los casos de uso.
+* Entity: El DAO.
