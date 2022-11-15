@@ -137,13 +137,16 @@ Suma total
 ![image](https://user-images.githubusercontent.com/109770731/201519999-b3babd74-30e5-4161-bceb-4cd7bb6101a9.png)
 ![image](https://user-images.githubusercontent.com/109770731/201520010-1c7969e0-4682-4147-8e1d-96adfa1ca49d.png)
 
-* Llevando a cabo una planificación unificada de desarrollo, con una estimación de los tiempos
+Llevando a cabo una planificación unificada de desarrollo, con una estimación de los tiempos
 necesarios para cada requisito funcional. Teniendo en cuenta que son 3 equipos de trabajadores 
 (2 personas en cada equipo) y cada uno de estos equipos trabaja 8 horas diarias. Cobrando cada equipo 20 euros la hora.
 En nuestro equipo de trabajo también se trabaja en festivos.
 Todas las personas pueden trabajar en todos los ámbitos, solapando iteraciones.
 Empezando el día 14 de noviembre y con una iteración final de una duración de 3 días. 
-Finalmente, nuestro software quedará definido el día 14 de diciembre, con un esfuerzo total de 412 horas.
-Por lo tanto, si tenemos 412 horas a repartir entre los 3 equipos. El precio será un total de 412*20, 8240€
+
+Duración: quedará definido el día 14 de diciembre, con un esfuerzo total de 412 horas
+
+Coste: si tenemos 412 horas a repartir entre los 3 equipos. El precio será un total de 412*20, 8240€
+
   
 
