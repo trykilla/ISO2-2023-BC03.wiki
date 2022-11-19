@@ -1,4 +1,4 @@
-# Errores en la planificación.
+## Errores en la planificación.
 
 En este apartado vamos a comentar los problemas y errores que hemos ido teniendo a lo largo de la práctica, en este caso, le toca a la planificación.
 
