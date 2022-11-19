@@ -2,7 +2,7 @@
 
 Somos el equipo BC-03 compuesto por:
 
-> Héctor Alberca Sánchez-Quintanar -> Representante
+> Héctor Alberca Sánchez-Quintanar -> Representante (https://www.linkedin.com/in/h%C3%A9ctor-alberca-s%C3%A1nchez-quintanar-b36958221/)
 
 > Rubén Crespo Calcerrada
 
