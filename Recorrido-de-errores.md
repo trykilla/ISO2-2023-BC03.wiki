@@ -11,3 +11,7 @@ En este apartado vamos a comentar los problemas y errores que hemos ido teniendo
 ## Error en commit análisis iteración 5
 
 En este caso, se trata de un lapsus que se produjo al hacer el commit de la fase de análisis de la iteración 5, el comentario adjunto decía que la fase terminada era la de diseño, cuando debía decir que era el análisis. Esto provoca que haya dos commits que indican que se ha finalizado la fase de diseño, aunque el primero de ellos se refiere a la de análisis.
+
+## Error en la estandarización
+
+Hemos tenido ciertos errores a la hora de subir y modificar archivos en los commit ya que cada pareja lo subía de una manera hasta que nos dimos cuenta. Esto fue un error puntual y ha sido corregido.
