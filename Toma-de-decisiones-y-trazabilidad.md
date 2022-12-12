@@ -2,10 +2,10 @@
 
 Algunas decisiones importantes que hemos seguido son las siguientes:
 * A la hora de crear *issues*: 
- * Las *issues* eran creadas siempre por el representante del equipo el mismo día de entrega de un trabajo para poder marcar cuándo se finalizaba una tarea. No era necesario marcar la issue como realizada en cuanto se hacía el trabajo, pero ha sido también regla el que se haya hecho.
- * Una *issue* no podía ser creada y cerrada por el mismo integrante. Las *issues* debían ser cerradas por el representante excepto en los casos en los que era él el que se encargaba de realizar la tarea. En este caso, cerrar la *issue* quedaba en manos del secretario y, si este no podía, en cualquiera de los otros miembros.
-* Importancia del equipo: Como se ha marcado en los puntos anteriores, en el equipo nadie era más que nadie, todos estábamos al mismo nivel y todo el mundo se encargaba de hacer todo. La única diferencia residía en la creación de *issues* o en la creación de actas de reunión. 
-* Edición de la "Wiki": Para la edición de la wiki todos podemos editar lo de todos, es decir, aunque por ejemplo Pedro y Dario se encarguen de la realización del diseño de la iteración 4, Rubén y Héctor podrían ayudar en la explicación en la "Wiki".
+    * Las *issues* eran creadas siempre por el representante del equipo el mismo día de entrega de un trabajo para poder marcar cuándo se finalizaba una tarea. No era necesario marcar la issue como realizada en cuanto se hacía el trabajo, pero ha sido también regla el que se haya hecho.
+    * Una *issue* no podía ser creada y cerrada por el mismo integrante. Las *issues* debían ser cerradas por el representante excepto en los casos en los que era él el que se encargaba de realizar la tarea. En este caso, cerrar la *issue* quedaba en manos del secretario y, si este no podía, en cualquiera de los otros miembros.
+   * Importancia del equipo: Como se ha marcado en los puntos anteriores, en el equipo nadie era más que nadie, todos estábamos al mismo nivel y todo el mundo se encargaba de hacer todo. La única diferencia residía en la creación de *issues* o en la creación de actas de reunión. 
+   * Edición de la "Wiki": Para la edición de la wiki todos podemos editar lo de todos, es decir, aunque por ejemplo Pedro y Dario se encarguen de la realización del diseño de la iteración 4, Rubén y Héctor podrían ayudar en la explicación en la "Wiki".
 
 # Trazabilidad
 
