@@ -15,6 +15,8 @@ En cuanto a cómo está repartido:
 * Para el Administrador: (R5 -> Peregrinos satisfechos)
 * Para el Servidor se implementarán todos los requisitos, dando acceso a las aplicaciones que toquen. 
 
-Se intentará que no se solapen las iteraciones de una misma aplicación. Si esto sucediera hemos decidido establecer unos horarios de trabajo; los grupos que trabajen a la vez en la misma aplicación hablarán previamente el día de antes para establecer si trabajarán en el horario de mañana o en el de tarde.
+## Follow the Sun
 
-En cuanto al reparto de Issues (las tareas) se realizará los Lunes antes de que todo el mundo empiece a trabajar, para que todos tengan claro lo que tienen que hacer durante la semana.
+Para que todas las parejas puedan trabajar en un mismo Visual Paradigm que contenga todas las aplicaciones nos quebramos la cabeza buscando una solución. Tras discutir y hablar con el profesor decidimos seguir una estrategia *follow the Sun* que usa una de las ramas de la ingeniería conocida como **Global Software Development**. Esta técnica consiste en que cada grupo trabaje en unos horarios distintos, incluyendo en la noche. Como cada grupo trabaja ocho horas y el día tiene veinticuatro, el reparto era simple. Siempre empezará el grupo cuyo trabajo esté más alto en el calendario, es decir, con el número de iteración más bajo, seguido de los demás, siempre por orden de menor a mayor. De este modo, se podrá trabajar durante todo el día, cada grupo en sus tareas sin la necesidad de interrumpir a otros. Para esto cuando un grupo sube su trabajo a GitHub, el siguiente solo tiene que actualizar su repositorio local y continuar trabajando. 
+
+
