@@ -31,3 +31,4 @@ Tras esto, todo empezó a funcionar como la seda. Nos reuníamos regularmente pa
 
 Ahora que el proyecto está acabando no podemos evitar sentirnos nostálgicos pensando en cómo empezó todo. Las cosas que hemos aprendido, la amistad que hemos forjado en el equipo e incluso aquella primera cerveza tomando nuestras primeras decisiones. Ha sido una experiencia. Estoy seguro de que hemos avanzado en nuestra carrera como ingenieros y que este proyecto no se queda aquí. Veremos que nos depara el futuro pero esto sólo es el principio.
 
+Por último, remarcar las palabras que no dejaba de repetirnos nuestro "cliente" -> *Es tu diseño, es tu decisión.* No cabe duda de que estas palabras han tenido gran influencia en nuestro proyecto. Agradecer a Ismael por su paciencia y comprensión que a veces ha tenido que tener con estos "baby ingenieros".
