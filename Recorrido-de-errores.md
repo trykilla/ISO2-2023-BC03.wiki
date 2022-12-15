@@ -15,3 +15,7 @@ En este caso, se trata de un lapsus que se produjo al hacer el commit de la fase
 ## Error en la estandarización
 
 Hemos tenido ciertos errores a la hora de subir y modificar archivos en los commit ya que cada pareja lo subía de una manera hasta que nos dimos cuenta. Esto fue un error puntual y ha sido corregido.
+
+## Día de retraso
+
+La versión beta sale con un día de retraso por problemas con la gestión en el equipo. No influye en el desarrollo porque estaba planeado para que hubiera tiempo de sobra.
