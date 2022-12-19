@@ -1,19 +1,30 @@
-Aquí pondremos cómo nos evaluamos cada integrante del equipo.
+Aquí desarrollaremos una autoevaluación a nivel grupal, otra individual, una evaluación de la asignatura y una serie de consejos para futuros estudiantes de Ingeniería del Software II.
 
-Primera revisión de autoevaluación - Tras séptima reunión. 
+# Autoevaluación grupal
+
+Aquí pondremos cómo nos evaluamos como grupo. 
+
+## Primera revisión de autoevaluación 
+
+- Tras séptima reunión. 
 
 Hasta la fecha de hoy, todos los integrantes están realizando sus tareas correspondientes y a su debido tiempo. Todos los asistentes del grupo han asistido a todas las reuniones programadas salvo motivo de peso y justificado. 
 La relación es buena entre todos y no ha habido ningún problema. También el líder del proyecto (Héctor Alberca) como el secretario (Pedro Campos) están cumpliendo con sus tareas de forma sobresaliente.
 
 En cuanto a las parejas de trabajo, tampoco encontramos ningún problema ya que todos han llevado una buena comunicación entre ellos y un buen reparto de tareas. 
 
-Autoevaluación final - Última semana
+## Autoevaluación final 
+- Última semana
 
 Tras estar el proyecto prácticamente acabado, consideramos que hemos trabajado bien como grupo. Como decíamos en la primera revisión de autoevaluación, todos cumplimos con nuestros proyectos y roles de la mejor manera posible. No ha habido fallos de comunicación entre el grupo, hemos mantenido una muy buena relación y muy buen ambiente, a pesar del agobio por los cambios en el proyecto. Además, todas las parejas han trabajado entre ellos también de manera óptima.
 
 Creemos haber aprendido mucho del ámbito de la Ingeniería Software, tanto de como realizar una buena planificación de un proyecto que siga un PUD como de gestión de configuración. Nos ha costado comprender cómo algunos conceptos como el de que hay que desarrollar los distintos componentes por separado, y luego todos ellos juntos formarán la aplicación final. En principio parece sencillo de entender, pero cosas como el manejo de versiones, o cómo realizar una buena planificación para cada uno de los componentes y aplicaciones, nos ha llevado un gran trabajo y esfuerzo.
 
 Por todo el trabajo realizado, la gestión del proyecto, y la gestión de grupo creemos que nos merecemos alrededor de un 8.
+
+# Autoevaluación individual
+
+Aquí especificaremos una evaluación personal de cada integrante del equipo.
 
 ## Héctor Alberca
 
@@ -38,3 +49,15 @@ Al igual que opinan el resto de mis compañeros, pienso que este trabajo ha sido
 ## Raúl Calzado
 
 Para mí también ha resultado un trabajo complicado y, a ratos, una experiencia poco agradable. Desde el principio hemos tratado de llevar las tareas al día y hacerlo lo mejor posible, pero al llegar a la mayoría de las clases de laboratorio, hemos sentido que lo que habíamos hecho no servía y teníamos que reestructurar todo el trabajo hecho hasta el momento. Sin embargo, es cierto que el agobio ocasionado por esto nos ha llevado a aprender y desarrollar herramientas a la hora de gestionar trabajos en grupo que nos serán muy útiles en el futuro. Por tanto, considero que el trabajo en equipo ha sido el mayor punto positivo de este trabajo. Hemos conseguido mantener una buena comunicación y entendimiento, a pesar de las múltiples ocasiones en las que nos agobiamos y no sabíamos que hacer. Además, nos hemos coordinado muy bien para dar el máximo de nosotros y hacer las entregas en su debido momento, tanto a nivel de grupo como con mi pareja Adrián. En cuanto a la Ingeniería Software, también hemos aprendido conceptos importantes del desarrollo de proyectos, aunque haya tenido que ser por las duras. Por todo esto, considero que mi nota personal puede estar sobre el 8.
+
+# Evaluación de la asignatura
+
+Como ya hemos comentado en las autoevaluaciones, nos ha resultado una asignatura difícil. El mayor problema no reside en seguir el trabajo al día, si no en la comprensión de los conceptos. Como estudiantes debemos cambiar el chip para ajustarnos a este nuevo paradigma de desarrollo software, pero este no resulta un paso fácil. Creemos que ahora, se aprende del fracaso. Tratas de realizar un buen desarrollo, y fallas porque no sabes cómo hacerlo aún, aprendes del error, y lo vuelves a intentar. Este método no nos parece mal, pero sí creemos que se podría llevar más de la mano al estudiante en el aprendizaje para evitar grandes frustraciones debidas a grandes fallos. Generalmente, creemos que este es el principal cambio que realizaríamos.
+
+Nos ha gustado la gestión de grupo y cómo hemos tenido que entendernos para lograr un buen desarrollo de las prácticas. Por otro lado, no nos ha gustado tanto el agobio que sentíamos cada vez que lo hacíamos mal y teníamos que hacer grandes reestructuraciones, o cuándo cometíamos un error grave.
+
+# Consejos para futuros estudiantes de ISO II
+
+En primer lugar, es importante saber cómo va a ser esta práctica, prueba y error desde el principio hasta el final. No debéis pasarlo mal porque os equivoquéis y tengáis que hacer cambios en vuestro proyecto. Seguramente sea algo que os pase varias veces a lo largo de los meses que dure el laboratorio, y es precisamente lo que se pretende, que aprendáis de vuestros errores. Por tanto, tratad de disfrutar lo máximo posible del proceso y no lo paséis muy mal por el resultado final.
+
+Es también muy importante el trabajo en equipo. Debéis saber comportaros como un grupo, apuntar todos juntos hacia el mismo objetivo mediante una buena comunicación. Para ello no solo es importante saber hablar, lo es incluso más saber escuchar y entender a tus compañeros. Tratad de crear un buen ambiente y todo fluirá mucho más. A nosotros nos ha ido genial en este aspecto.
