@@ -18,7 +18,7 @@ Hemos tenido ciertos errores a la hora de subir y modificar archivos en los comm
 
 ## Día de retraso
 
-La versión beta sale con un día de retraso por problemas con la gestión en el equipo. No influye en el desarrollo porque estaba planeado para que hubiera tiempo de sobra.
+La versión final sale con un día de retraso por problemas con la gestión en el equipo. No influye en el desarrollo porque estaba planeado para que hubiera tiempo de sobra.
 
 ## Confusión agente y clases DAO
 
@@ -28,7 +28,7 @@ En las iteraciones que van de la 3 a la 6, se produjo esta confusión. Se dijo q
 
 ## Retraso en la release final
 
-En la clase del 15 de diciembre también vimos que teníamos que realizar varios ajustes respecto a la implementación que habíamos llevado a cabo. Para poder hacer estos cambios, hemos tenido que retrasar la fecha de la final release que estaba programada para el día , y finalmente se lanza el día .
+En la clase del 15 de diciembre también vimos que teníamos que realizar varios ajustes respecto a la implementación que habíamos llevado a cabo. Para poder hacer estos cambios, hemos tenido que retrasar la fecha de la final release que estaba programada para el día 16 , y finalmente se lanza el día 19.
 
 ## Especificación de versiones y componentes
 
