@@ -7,6 +7,14 @@ La relación es buena entre todos y no ha habido ningún problema. También el l
 
 En cuanto a las parejas de trabajo, tampoco encontramos ningún problema ya que todos han llevado una buena comunicación entre ellos y un buen reparto de tareas. 
 
+Autoevaluación final - Última semana
+
+Tras estar el proyecto prácticamente acabado, consideramos que hemos trabajado bien como grupo. Como decíamos en la primera revisión de autoevaluación, todos cumplimos con nuestros proyectos y roles de la mejor manera posible. No ha habido fallos de comunicación entre el grupo, hemos mantenido una muy buena relación y muy buen ambiente, a pesar del agobio por los cambios en el proyecto. Además, todas las parejas han trabajado entre ellos también de manera óptima.
+
+Creemos haber aprendido mucho del ámbito de la Ingeniería Software, tanto de como realizar una buena planificación de un proyecto que siga un PUD como de gestión de configuración. Nos ha costado comprender cómo algunos conceptos como el de que hay que desarrollar los distintos componentes por separado, y luego todos ellos juntos formarán la aplicación final. En principio parece sencillo de entender, pero cosas como el manejo de versiones, o cómo realizar una buena planificación para cada uno de los componentes y aplicaciones, nos ha llevado un gran trabajo y esfuerzo.
+
+Por todo el trabajo realizado, la gestión del proyecto, y la gestión de grupo creemos que nos merecemos alrededor de un 8.
+
 ## Héctor Alberca
 
 Esta vez me tocó a mi ser el representante de este equipo maravilloso. Mi elección fue por sorteo aunque conté con el favor y el apoyo del equipo en todo momento. Cuando digo que mi equipo era maravilloso, lo digo de verdad. Ha sido muy fácil trabajar con ellos pese a las adversidades que tuvimos al principio. Muchas de las adversidades que nos han surgido han sido por desconocimiento de este modo de trabajar. Dicho esto, creo que he cumplido con mis propósitos como representante del grupo. He asistido a todas las reuniones, abierto todas las "issues" correspondientes y entregado todos mis trabajos a tiempo y de forma correcta, salvo en algún caso excepcional. Ha sido toda una experiencia trabajar de esta manera y estoy seguro de que me llevo aprendizajes que de otra forma no habría obtenido. No es un trabajo perfecto ni mucho menos, pero al fin y al cabo, es nuestro primer trabajo. De esta experiencia me llevo a mis compañeros, que como ya decía antes, me han apoyado en todas las decisiones con respecto a las distintas aplicaciones y al modelo del proceso unificado. Ha sido difícil pero en todo momento estábamos organizados y nadie ponía ninguna pega. Por todo esto, y pese a que he tenido errores creo que mi nota debe ser un 9/10, aunque la mayor parte de esta nota, se la debería a mi equipo.
