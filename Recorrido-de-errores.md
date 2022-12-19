@@ -29,3 +29,7 @@ En las iteraciones que van de la 3 a la 6, se produjo esta confusión. Se dijo q
 ## Retraso en la release final
 
 En la clase del 15 de diciembre también vimos que teníamos que realizar varios ajustes respecto a la implementación que habíamos llevado a cabo. Para poder hacer estos cambios, hemos tenido que retrasar la fecha de la final release que estaba programada para el día , y finalmente se lanza el día .
+
+## Especificación de versiones y componentes
+
+También en la clase del 15 de diciembre nos damos cuenta de que la especificación de las versiones que teníamos, dejaba mucho que desear ya que Ismael nos mostró una tabla de otro grupo en la que mostraban los diferentes componentes con sus respectivos paquetes y clases en las que se decían sus versiones. Decidimos hacer el esfuerzo de incluir una parecida en nuestro trabajo en la sección de [Aplicaciones](https://github.com/trykilla/ISO2-2023-BC03/wiki/Aplicaciones). 
