@@ -10,10 +10,10 @@ El Requisito Funcional 1, siendo este el "Login", será el mismo para todos.
 Se tratará una relación 1:1, es decir un Requisito representa un Caso de Uso, y a su vez, una iteración. 
 
 En cuanto a cómo está repartido:
-* Para el Peregrino serían los requisitos: (R2 -> Geoposicionamiento, R4 -> Valoraciones, R6 -> Planificación de etapas).
-* Para el Dueño del Negocio: (R3 -> Información de negocio)
-* Para el Administrador: (R5 -> Peregrinos satisfechos)
-* Para el Servidor se implementarán todos los requisitos, dando acceso a las aplicaciones que toquen. 
+* En la aplicación del Peregrino deben cumplirse los requisitos: (R2 -> Geoposicionamiento, R4 -> Valoraciones, R6 -> Planificación de etapas).
+* En la del Dueño del Negocio: (R3 -> Información de negocio)
+* En la del Administrador: (R5 -> Peregrinos satisfechos)
+* En la del Servidor se implementarán todos los requisitos, dando acceso a las aplicaciones que toquen. 
 
 ## Follow the Sun
 
