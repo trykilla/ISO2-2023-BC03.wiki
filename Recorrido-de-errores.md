@@ -22,4 +22,10 @@ La versión beta sale con un día de retraso por problemas con la gestión en el
 
 ## Confusión agente y clases DAO
 
-En las iteraciones que van de la 3 a la 6, se produjo esta confusión. Se dijo que aparece el agente, cuándo realmente es una clase DAO la que debe aparecer, para recuperar los datos de ese objeto concreto de la base de datos. La clase Agente sirve para la conexión general con la base de datos, se debe desarrollar una vez y reutilizarse en el resto de componentes.
+Nos dimos cuenta de este error en la clase del 15 de diciembre por unos comentarios de Ismael.
+
+En las iteraciones que van de la 3 a la 6, se produjo esta confusión. Se dijo que aparece el agente, cuándo realmente es una clase DAO la que debe aparecer para recuperar los datos de ese objeto concreto de la base de datos. La clase Agente sirve para la conexión general con la base de datos, se debe desarrollar una vez y reutilizarse en el resto de componentes. Por tanto, esta debió haber sido desarrollada para la primera iteración.
+
+## Retraso en la release final
+
+En la clase del 15 de diciembre también vimos que teníamos que realizar varios ajustes respecto a la implementación que habíamos llevado a cabo. Para poder hacer estos cambios, hemos tenido que retrasar la fecha de la final release que estaba programada para el día , y finalmente se lanza el día .
