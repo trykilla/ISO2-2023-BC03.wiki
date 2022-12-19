@@ -19,3 +19,7 @@ Hemos tenido ciertos errores a la hora de subir y modificar archivos en los comm
 ## Día de retraso
 
 La versión beta sale con un día de retraso por problemas con la gestión en el equipo. No influye en el desarrollo porque estaba planeado para que hubiera tiempo de sobra.
+
+## Confusión agente y clases DAO
+
+En las iteraciones que van de la 3 a la 6, se produjo esta confusión. Se dijo que aparece el agente, cuándo realmente es una clase DAO la que debe aparecer, para recuperar los datos de ese objeto concreto de la base de datos. La clase Agente sirve para la conexión general con la base de datos, se debe desarrollar una vez y reutilizarse en el resto de componentes.
