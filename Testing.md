@@ -2,7 +2,7 @@
 
 Aquí se referenciarán los repositorios de cada grupo correspondientes al testing de los problemas planteados en las prácticas de testing y mantenimiento.
 
-## Pedro y Dario -> Realización del problema uno y testing del problema tres.
+## Raúl y Adrián -> Realización del problema uno y testing del problema tres.
 
 [Testing-Problema3](https://github.com/Raulco02/ISO2-2022-BC03-TestingP3.git)
 
