@@ -32,4 +32,4 @@ En la clase del 15 de diciembre también vimos que teníamos que realizar varios
 
 ## Especificación de versiones y componentes
 
-También en la clase del 15 de diciembre nos damos cuenta de que la especificación de las versiones que teníamos, dejaba mucho que desear ya que Ismael nos mostró una tabla de otro grupo en la que mostraban los diferentes componentes con sus respectivos paquetes y clases en las que se decían sus versiones. Decidimos hacer el esfuerzo de incluir una parecida en nuestro trabajo en la sección de [Aplicaciones](https://github.com/trykilla/ISO2-2023-BC03/wiki/Aplicaciones). 
+También en la clase del 15 de diciembre nos damos cuenta de que la especificación de las versiones que teníamos, dejaba mucho que desear ya que Ismael nos mostró una tabla de otro grupo en la que mostraban los diferentes componentes con sus respectivos paquetes y clases en las que se decían sus versiones. Decidimos hacer el esfuerzo de incluir una parecida en nuestro trabajo en la sección de la Iteración 0 [Gestión de configuración](https://github.com/trykilla/ISO2-2023-BC03/wiki/2.-Iteraci%C3%B3n-0-%23-Plan-de-gesti%C3%B3n-de-configuraci%C3%B3n#tabla). 
